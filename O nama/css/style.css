@@ -1,6 +1,7 @@
 *
 {
     font-family: Segoe UI, Arial, Roboto;
+    
 }
 body
 {
@@ -42,6 +43,7 @@ body
 .podnozije
 {
     background-color: white;
+    text-align: center;
 }
 .podnozije ul
 {
