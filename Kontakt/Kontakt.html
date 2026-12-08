@@ -4,51 +4,47 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kontakt</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     
 <header>
-    <center>
-        <a href="../Index/Index.html">
-            <img src="../Slike/Elektro fix logo.png" alt="Logo " width="25%" height="25%">
+    <div class="navmeni">
+        <a href="#">
+            <img src="../Slike/Elektro fix logo.png" alt="Logo ">
         </a>
-            <nav>
-                <a href="../Index/Index.html">Pocetna</a>
-                <a href="../O nama/O nama.html">O nama</a>
-                <a href="../Usluge/Usluge.html">Usluge</a>
-                <a href="../Galerija/Galerija.html">Galerija</a>
-                <a href="../Kontakt/Kontakt.html">Kontakt</a>
-            </nav>
-    </center>
+        <nav>
+            <a href="../Index/Index.html">Pocetna</a>
+            <a href="../O nama/O nama.html">O nama</a>
+            <a href="../Usluge/Usluge.html">Usluge</a>
+            <a href="../Galerija/Galerija.html">Galerija</a>
+            <a href="../Kontakt/Kontakt.html">Kontakt</a>
+        </nav>
+    </div>
 </header>
 
 <main>
-    <center>
-        <hr>
+       <div class="kontakt">
+            <h1>Kontaktirajte nas</h1>
+       </div>
 
-        <h1>Kontaktirajte nas</h1>
-        
-        <hr>
+       <div class="kontakttea">
+            <dl>
+                <dt><h1>Telefon</h1></dt>
+                <dd>+381 060 123 4567</dd>
 
-        
-        <dl>
-            <dt><h1>Telefon</h1></dt>
-            <dd>+381 060 123 4567</dd>
+                <dt><h1>Email</h1></dt>
+                <dd>info@elektrolux.rs</dd>
 
-            <dt><h1>Email</h1></dt>
-            <dd>info@elektrolux.rs</dd>
+                <dt><h1>Adresa</h1></dt>
+                <dd>Novi Sad, Srbija</dd>
+            </dl>
+        </div>
 
-            <dt><h1>Adresa</h1></dt>
-            <dd>Novi Sad, Srbija</dd>
-        </dl>
-
-        <hr>
-
+    <div class="radnovreme">
         <h1>Radno Vreme</h1>
 
-        <hr>
-
-        <table border="1">
+        <table >
             <tr>
                 <th>Ponedeljak</th>
                 <td>8:00</td>
@@ -82,11 +78,13 @@
                 <th>Nedelja</th>
             </tr>
         </table>
+    </div>
+       
+    <div class="ppporuka">
+        <h1> Posaljite poruku</h1>
+    </div>
 
-        <hr>
-
-        <h1>Ocete da nas pitate nesto? Posaljite poruku</h1>
-
+    <div class="poruka">
         <form name="Poruka">
             <p>Ime: <br>
                 <input type="text" name="Ime" id="ime" size="20" required>
@@ -111,16 +109,16 @@
                 </select>
             </p>
             <p>Poruka: <br>
-                    <textarea name="PorukaPolje" id="PP" rows="8" cols="50" placeholder="Poruka"></textarea>
+                    <textarea name="PorukaPolje" id="PP" rows="8" cols="50" placeholder="Poruka" ></textarea>
             </p>
             <button type="submit">Pošalji</button>
         </form>
-    </center>
+    </div>
 
 </main>
 
 <footer> 
-    <center>
+    <div class="podnozije">
         <h2>Zapratite nas</h2>
             <ul>
                 <a href="https://www.instagram.com/">
@@ -130,7 +128,7 @@
                     <img src="../Slike/Facebook logo.png" alt="Facebook" width="50px">
                 </a>
             </ul>
-    </center>
+    </div>
 </footer>
     
 </body>

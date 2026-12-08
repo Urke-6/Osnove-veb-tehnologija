@@ -1,0 +1,142 @@
+*
+{
+    font-family: Segoe UI, Arial, Roboto;
+    
+}
+body
+{
+    background-color: rgb(248, 212, 111);
+    margin: 0;
+    padding: 0;
+}
+.navmeni
+{
+    display: flex;
+    align-items: center;
+    border-bottom: 3px solid black;
+    background-color: white;
+    height: 75px;
+}
+.navmeni img
+{
+    width: 120px;
+    height: 60px;
+}
+.navmeni nav 
+{
+    display: flex;
+    align-items: center;
+    margin: 0 auto;
+}
+.navmeni a
+{
+    text-decoration: none;
+    color: black ;
+    font-size: x-large;
+    margin: 40px;
+    
+}
+.navmeni a:hover
+{
+    text-decoration: underline;
+}
+.podnozije
+{
+    background-color: white;
+    text-align: center;
+}
+.podnozije ul
+{
+    text-align: center;
+}
+
+.kontakt
+{
+    margin-top: 50px;
+    text-align: center;
+    background-color: white;
+    border-radius: 15px;
+    margin-left: 35%;
+    margin-right: 35%;
+    padding: 20px;
+}
+.kontakttea
+{
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    background-color: white;
+    width: 400px;
+    margin: 0 auto;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    border-radius: 18px;
+    text-align: center;
+    font-size: x-large;
+}
+.radnovreme
+{
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    background-color: white;
+    text-align: center;
+    margin: 0 auto;
+    width: 800px;
+    border-radius: 18px;
+    padding: 20px;
+}
+.radnovreme table
+{
+    width: 700px;
+    border: 2px solid black;
+    border-collapse: collapse;
+
+    
+}
+tr,th,td
+{
+    border: 2px solid black;
+    border-collapse: collapse;
+}
+.poruka
+{
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    width: 500px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 20px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    text-align: center;
+    font-size: x-large;
+    border-radius: 18px;
+}
+.ppporuka
+{
+    margin-top: 50px;
+    text-align: center;
+    background-color: white;
+    border-radius: 15px;
+    margin-left: 35%;
+    margin-right: 35%;
+    padding: 20px;
+    
+}
+button
+{
+    width: 120px;
+    height: 50px;
+    border-radius: 18px;
+    font-size: large;
+    transition: 0.3s;
+}   
+button:hover
+{
+    background-color: rgb(248, 212, 111);
+    cursor: pointer;
+    color: white;
+    transition: 0.3s;
+}
